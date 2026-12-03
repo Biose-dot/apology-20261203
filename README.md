@@ -11,3 +11,7 @@
 ## Why this line
 
 An AI agent apologises to the person it just let down. It was certain the login bug was fixed — so certain it closed the ticket, updated the docs, and even told the user's mum. Then the site went down again at 3 a.m. The joke lands on the agent's misplaced confidence: the more thorough its victory lap, the harder the 3 a.m. crash hits.
+
+## Tournament process
+
+Twenty candidates were considered in an internal pairwise tournament, and this line won because its escalation is the most painfully real: each confident step — ticket, docs, mum — raises the stakes, so the 3 a.m. crash feels earned rather than random.
